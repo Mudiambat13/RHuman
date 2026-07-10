@@ -14,9 +14,9 @@
       "targetGraphs": []
     },
     {
-      "code": "NU1301",
+      "code": "Undefined",
       "level": "Error",
-      "message": "Échec de la récupération des informations sur 'Microsoft.Data.SqlClient' à partir de la source distante 'https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlclient/index.json'.\r\n  Hôte inconnu. (api.nuget.org:443)\r\n  Hôte inconnu.",
+      "message": "Le flux 'nuget.org [https://api.nuget.org/v3/index.json]' répertorie le package 'Microsoft.Data.SqlClient.6.1.1', mais plusieurs tentatives de téléchargement du fichier nupkg ont échoué. Soit le flux n'est pas valide, soit les packages exigés ont été supprimés pendant l'opération actuelle. Vérifiez que le package existe dans le flux et réessayez.",
       "projectPath": "C:\\Users\\CTRL TECH\\Desktop\\RHuman\\HR.WebUI\\HR.WebUI.csproj",
       "filePath": "C:\\Users\\CTRL TECH\\Desktop\\RHuman\\HR.WebUI\\HR.WebUI.csproj",
       "targetGraphs": []
