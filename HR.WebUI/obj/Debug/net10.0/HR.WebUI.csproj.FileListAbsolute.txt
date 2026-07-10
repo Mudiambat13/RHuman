@@ -1,0 +1,8 @@
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.csproj.AssemblyReference.cache
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.AssemblyInfoInputs.cache
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.AssemblyInfo.cs
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.csproj.CoreCompileInputs.cache
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.MvcApplicationPartsAssemblyInfo.cache

@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "xKuZoBzeR14=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\CTRL TECH\\Desktop\\RHuman\\HR.WebUI\\HR.WebUI.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "message": "Échec du téléchargement du package 'Microsoft.Data.SqlClient.6.1.1' à partir de 'https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlclient/6.1.1/microsoft.data.sqlclient.6.1.1.nupkg'.\r\nHôte inconnu. (api.nuget.org:443)\r\n  Hôte inconnu.",
+      "projectPath": "C:\\Users\\CTRL TECH\\Desktop\\RHuman\\HR.WebUI\\HR.WebUI.csproj",
+      "filePath": "C:\\Users\\CTRL TECH\\Desktop\\RHuman\\HR.WebUI\\HR.WebUI.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Échec de la récupération des informations sur 'Microsoft.Data.SqlClient' à partir de la source distante 'https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlclient/index.json'.\r\n  Hôte inconnu. (api.nuget.org:443)\r\n  Hôte inconnu.",
+      "projectPath": "C:\\Users\\CTRL TECH\\Desktop\\RHuman\\HR.WebUI\\HR.WebUI.csproj",
+      "filePath": "C:\\Users\\CTRL TECH\\Desktop\\RHuman\\HR.WebUI\\HR.WebUI.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

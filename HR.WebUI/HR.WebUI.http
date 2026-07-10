@@ -1,0 +1,6 @@
+@HR.WebUI_HostAddress = http://localhost:5167
+
+GET {{HR.WebUI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

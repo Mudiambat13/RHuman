@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HR.Domain/HR.Domain.csproj" />
+  <Project Path="HR.Infrastructure/HR.Infrastructure.csproj" />
+  <Project Path="HR.WebUI/HR.WebUI.csproj" />
+</Solution>
