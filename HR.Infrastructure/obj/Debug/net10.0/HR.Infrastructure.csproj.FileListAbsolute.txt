@@ -13,3 +13,4 @@ C:\Users\CTRL TECH\Desktop\RHuman\HR.Infrastructure\obj\Debug\net10.0\HR.Infrast
 C:\Users\CTRL TECH\Desktop\RHuman\HR.Infrastructure\obj\Debug\net10.0\refint\HR.Infrastructure.dll
 C:\Users\CTRL TECH\Desktop\RHuman\HR.Infrastructure\obj\Debug\net10.0\HR.Infrastructure.pdb
 C:\Users\CTRL TECH\Desktop\RHuman\HR.Infrastructure\obj\Debug\net10.0\ref\HR.Infrastructure.dll
+C:\Users\CTRL TECH\Desktop\RHuman\HR.Infrastructure\obj\Debug\net10.0\HR.Infrastructure.sourcelink.json

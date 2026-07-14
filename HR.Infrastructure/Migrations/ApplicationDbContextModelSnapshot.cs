@@ -15,15 +15,11 @@ namespace HR.Infrastructure.Migrations
                 .HasAnnotation("ProductVersion", "10.0.9")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
-            SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
-
             modelBuilder.Entity("HR.Domain.Entities.Department", b =>
             {
                 b.Property<int>("Id")
                     .ValueGeneratedOnAdd()
                     .HasColumnType("int");
-
-                SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                 b.Property<DateTime>("CreatedAt")
                     .HasColumnType("datetime2");
@@ -48,8 +44,6 @@ namespace HR.Infrastructure.Migrations
                 b.Property<int>("Id")
                     .ValueGeneratedOnAdd()
                     .HasColumnType("int");
-
-                SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                 b.Property<DateTime>("CreatedAt")
                     .HasColumnType("datetime2");
@@ -102,8 +96,6 @@ namespace HR.Infrastructure.Migrations
                     .ValueGeneratedOnAdd()
                     .HasColumnType("int");
 
-                SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
                 b.Property<int?>("ApprovedByEmployeeId")
                     .HasColumnType("int");
 
@@ -152,8 +144,6 @@ namespace HR.Infrastructure.Migrations
                     .ValueGeneratedOnAdd()
                     .HasColumnType("int");
 
-                SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
                 b.Property<decimal>("BaseSalary")
                     .HasPrecision(18, 2)
                     .HasColumnType("decimal(18,2)");
@@ -194,8 +184,6 @@ namespace HR.Infrastructure.Migrations
                 b.Property<int>("Id")
                     .ValueGeneratedOnAdd()
                     .HasColumnType("int");
-
-                SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                 b.Property<string>("ContractType")
                     .IsRequired()
@@ -264,8 +252,6 @@ namespace HR.Infrastructure.Migrations
                     .ValueGeneratedOnAdd()
                     .HasColumnType("int");
 
-                SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
                 b.Property<string>("ClaimType")
                     .HasColumnType("nvarchar(max)");
 
@@ -288,8 +274,6 @@ namespace HR.Infrastructure.Migrations
                 b.Property<int>("Id")
                     .ValueGeneratedOnAdd()
                     .HasColumnType("int");
-
-                SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                 b.Property<string>("ClaimType")
                     .HasColumnType("nvarchar(max)");
@@ -446,9 +430,9 @@ namespace HR.Infrastructure.Migrations
 
             modelBuilder.Entity("HR.Domain.Entities.Department", b =>
             {
-                b.HasMany(e => e.Employees)
-                    .WithOne(e => e.Department)
-                    .HasForeignKey(e => e.DepartmentId)
+                b.HasMany("Employees")
+                    .WithOne("Department")
+                    .HasForeignKey("DepartmentId")
                     .OnDelete(DeleteBehavior.Restrict);
             });
 

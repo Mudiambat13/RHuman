@@ -10,3 +10,4 @@ C:\Users\CTRL TECH\Desktop\RHuman\HR.Domain\obj\Debug\net10.0\HR.Domain.dll
 C:\Users\CTRL TECH\Desktop\RHuman\HR.Domain\obj\Debug\net10.0\refint\HR.Domain.dll
 C:\Users\CTRL TECH\Desktop\RHuman\HR.Domain\obj\Debug\net10.0\HR.Domain.pdb
 C:\Users\CTRL TECH\Desktop\RHuman\HR.Domain\obj\Debug\net10.0\ref\HR.Domain.dll
+C:\Users\CTRL TECH\Desktop\RHuman\HR.Domain\obj\Debug\net10.0\HR.Domain.sourcelink.json
