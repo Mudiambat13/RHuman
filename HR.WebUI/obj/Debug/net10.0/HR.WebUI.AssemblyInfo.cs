@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HR.WebUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+951c13f188a5a821443ebb5dcf4b59fcddb94a67")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3916462590b853bb4c227e8ee486f7f9d8943eec")]
 [assembly: System.Reflection.AssemblyProductAttribute("HR.WebUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HR.WebUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

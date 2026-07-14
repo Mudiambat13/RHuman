@@ -78,3 +78,5 @@ C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\refint\HR.WebUI.dll
 C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.pdb
 C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.genruntimeconfig.cache
 C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\ref\HR.WebUI.dll
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.RazorAssemblyInfo.cache
+C:\Users\CTRL TECH\Desktop\RHuman\HR.WebUI\obj\Debug\net10.0\HR.WebUI.RazorAssemblyInfo.cs

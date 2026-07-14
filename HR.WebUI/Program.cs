@@ -29,6 +29,7 @@ builder.Services.AddScoped<ISalarySlipService, SalarySlipService>();
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
+builder.Services.AddRazorPages();
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll", builder =>
@@ -48,32 +49,13 @@ app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseAuthorization();
 
-const string swaggerHtml = @"<!DOCTYPE html>
-<html lang=""en"">
-<head>
-  <meta charset=""UTF-8"" />
-  <meta name=""viewport"" content=""width=device-width, initial-scale=1"" />
-  <title>HR.WebUI API</title>
-  <link rel=""stylesheet"" href=""https://cdnjs.cloudflare.com/ajax/libs/swagger-ui/4.29.0/swagger-ui.css"" />
-</head>
-<body>
-  <div id=""swagger-ui""></div>
-  <script src=""https://cdnjs.cloudflare.com/ajax/libs/swagger-ui/4.29.0/swagger-ui-bundle.js""></script>
-  <script src=""https://cdnjs.cloudflare.com/ajax/libs/swagger-ui/4.29.0/swagger-ui-standalone-preset.js""></script>
-  <script>
-    window.onload = () => {
-      SwaggerUIBundle({
-        url: '/openapi',
-        dom_id: '#swagger-ui',
-        presets: [SwaggerUIBundle.presets.apis, SwaggerUIStandalonePreset],
-        layout: 'StandaloneLayout'
-      });
-    };
-  </script>
-</body>
-</html>";
+app.UseCors("AllowAll");
+app.UseHttpsRedirection();
+app.UseAuthentication();
+app.UseAuthorization();
 
-app.MapGet("/", () => Results.Text(swaggerHtml, "text/html"));
+app.MapOpenApi();
+app.MapRazorPages();
 app.MapControllers();
 
 app.Run();
